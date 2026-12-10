@@ -1,0 +1,18 @@
+MEGAMP BATTERY WARRANTY CLAIMS DASHBOARD
+Implementation notes
+
+What I would add with more time
+1. Connect the dashboard to the proposed FastAPI backend and PostgreSQL database so claims persist after refresh and can be shared by multiple staff members.
+2. Add secure staff login and role-based permissions for viewers, claims staff, approvers and administrators.
+3. Add claim details, inspection remarks, supporting documents/photos and a searchable status-change history.
+4. Add server-side validation, duplicate-claim checks, pagination and clearer error handling.
+5. Add automated unit and integration tests for search, filtering, permitted transitions, forbidden transitions and authorization.
+6. Add deployment configuration, monitoring, backups and accessibility checks.
+
+AI tools used
+- ChatGPT was used as an assistance tool for planning, code drafting, explanations and review.
+- I reviewed the generated code, ran the dashboard in a browser, and manually tested the sample-data counts, claim-number search, serial-number search, status filter and claim status update actions.
+- The sample claims are fictional demonstration data.
+
+Current prototype limitation
+The submitted Part 1 dashboard is a standalone HTML prototype. Claim changes are held in browser memory and reset when the page is refreshed. No real backend, login or persistent database is connected in this prototype.
